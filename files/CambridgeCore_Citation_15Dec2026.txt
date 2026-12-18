@@ -1,1 +1,0 @@
-@article{Etro_2018, title={The Economics of Renaissance Art}, volume={78}, DOI={10.1017/S0022050718000244}, number={2}, journal={The Journal of Economic History}, author={Etro, Federico}, year={2018}, pages={500–538}}
